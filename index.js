@@ -20,5 +20,3 @@ form.addEventListener("submit", function (e) {
 
 //   Intoduce another if-else loop to print the mesage if the perdon is under weight, over weight, or normal weight. 
 });
-
-// Commit message : This project was to understand event listners on different events like submit and understanding the form working with Event listeners
